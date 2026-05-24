@@ -1,0 +1,545 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>CodeNova — Software Empresarial</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"/>
+  <link rel="stylesheet" href="css/styles.css"/>
+</head>
+<body>
+<nav class="nav-principal" id="navbar">
+  <div class="nav-cont">
+    <a href="index.html" class="nav-logo-link" aria-label="CodeNova">
+      <img src="img/Logo.png" alt="CodeNova"/>
+    </a>
+    <ul class="nav-menu" id="navMenu">
+      <li><a href="index.html" class="activo">Inicio</a></li>
+      <li><a href="galeria.html">Galería</a></li>
+      <li><a href="acerca.html">Acerca de</a></li>
+      <li><a href="contacto.html">Contacto</a></li>
+      <li><a href="autores.html">Autores</a></li>
+      <li class="nav-accion">
+        <a href="contacto.html" class="btn-cn btn-cn-primario btn-cn-pequeño">Solicitar Demo</a>
+      </li>
+    </ul>
+    <button class="btn-menu" id="btnMenu" aria-label="Menú">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+<main>
+  <section class="hero-inicio" role="region" aria-label="Banner principal">
+    <div class="hero-fondo"></div>
+    <div class="hero-burbuja hero-burbuja-1"></div>
+    <div class="hero-burbuja hero-burbuja-2"></div>
+    <div class="hero-burbuja hero-burbuja-3"></div>
+    <div class="slider-contenedor" role="presentation">
+      <div class="slider-wrapper">
+        <div class="slide slide-activo" role="group" aria-label="Slide 1 de 3: Software Empresarial" aria-hidden="false">
+          <div class="container">
+            <div class="hero-grid">
+              <div class="hero-texto">
+                <div class="hero-label animar-entrada">
+                  <span class="punto-verde"></span>
+                  Software Empresarial #1 en Centroamérica
+                </div>
+                <h1 class="animar-entrada-2">
+                  Impulsa tu empresa con tecnología inteligente y <span class="texto-naranja">moderna</span>
+                </h1>
+                <p class="hero-parrafo animar-entrada-3">
+                  Soluciones de software ERP, nube y analítica diseñadas para empresas centroamericanas que quieren crecer más rápido.
+                </p>
+                <div class="hero-botones animar-entrada-3">
+                  <a href="galeria.html" class="btn-cn btn-cn-primario">Ver Productos &rarr;</a>
+                  <a href="acerca.html" class="btn-cn btn-cn-borde">Conocer más</a>
+                </div>
+              </div>
+              <div class="hero-img animar-entrada-2">
+                <div class="tarj-float tarj-float-inf">
+                  <div class="icono-tarjeta icono-verde">📈</div>
+                  <div>
+                    <div class="tarjeta-etiq">Crecimiento anual</div>
+                    <div class="tarjeta-valor">+40%</div>
+                  </div>
+                </div>
+                <div class="hero-img-prin">
+                  <img src="img/index imagen prinsipal.jpeg" alt="Equipo CodeNova trabajando"/>
+                </div>
+                <div class="tarj-float tarj-float-sup">
+                  <div class="icono-tarjeta icono-indigo">🏆</div>
+                  <div>
+                    <div class="tarjeta-etiq">Rendimiento garantizado</div>
+                    <div class="tarjeta-valor">99.9%</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="slide" role="group" aria-label="Slide 2 de 3: Nube y Seguridad" aria-hidden="true">
+          <div class="container">
+            <div class="hero-grid">
+              <div class="hero-texto">
+                <div class="hero-label animar-entrada">
+                  <span class="punto-verde"></span>
+                  Seguridad en la Nube
+                </div>
+                <h1 class="animar-entrada-2">
+                  Tus datos seguros con <span class="texto-naranja">CloudSync</span>
+                </h1>
+                <p class="hero-parrafo animar-entrada-3">
+                  Cifrado AES-256, respaldos automáticos y disponibilidad 99.9% garantizada. Acceso desde cualquier dispositivo, en cualquier momento.
+                </p>
+                <div class="hero-botones animar-entrada-3">
+                  <a href="galeria.html" class="btn-cn btn-cn-primario">Explorar CloudSync &rarr;</a>
+                  <a href="contacto.html" class="btn-cn btn-cn-borde">Solicitar demo</a>
+                </div>
+              </div>
+              <div class="hero-img animar-entrada-2">
+                <div class="tarj-float tarj-float-inf">
+                  <div class="icono-tarjeta icono-verde">🔒</div>
+                  <div>
+                    <div class="tarjeta-etiq">Encriptación</div>
+                    <div class="tarjeta-valor">AES-256</div>
+                  </div>
+                </div>
+                <div class="hero-img-prin">
+                  <img src="img/producto index2.jpeg" alt="Dashboard CloudSync seguro"/>
+                </div>
+                <div class="tarj-float tarj-float-sup">
+                  <div class="icono-tarjeta icono-indigo">☁️</div>
+                  <div>
+                    <div class="tarjeta-etiq">Disponibilidad</div>
+                    <div class="tarjeta-valor">99.9%</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="slide" role="group" aria-label="Slide 3 de 3: Inteligencia Artificial" aria-hidden="true">
+          <div class="container">
+            <div class="hero-grid">
+              <div class="hero-texto">
+                <div class="hero-label animar-entrada">
+                  <span class="punto-verde"></span>
+                  Business Intelligence Avanzado
+                </div>
+                <h1 class="animar-entrada-2">
+                  Decisiones inteligentes con <span class="texto-naranja">DataVault</span>
+                </h1>
+                <p class="hero-parrafo animar-entrada-3">
+                  Análisis predictivo con machine learning. Anticipa tendencias, optimiza inventario y maximiza rentabilidad con precisión del 92%.
+                </p>
+                <div class="hero-botones animar-entrada-3">
+                  <a href="galeria.html" class="btn-cn btn-cn-primario">Ver DataVault &rarr;</a>
+                  <a href="acerca.html" class="btn-cn btn-cn-borde">Conocer más</a>
+                </div>
+              </div>
+              <div class="hero-img animar-entrada-2">
+                <div class="tarj-float tarj-float-inf">
+                  <div class="icono-tarjeta icono-verde">📊</div>
+                  <div>
+                    <div class="tarjeta-etiq">Precisión IA</div>
+                    <div class="tarjeta-valor">92%</div>
+                  </div>
+                </div>
+                <div class="hero-img-prin">
+                  <img src="img/producto index3.jpeg" alt="Analytics con inteligencia artificial"/>
+                </div>
+                <div class="tarj-float tarj-float-sup">
+                  <div class="icono-tarjeta icono-indigo">🤖</div>
+                  <div>
+                    <div class="tarjeta-etiq">Machine Learning</div>
+                    <div class="tarjeta-valor">Activo</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+      <div class="slider-controles" role="group" aria-label="Controles del banner">
+        <button class="slider-btn slider-anterior" aria-label="Anterior (Slide anterior)" aria-controls="slider-slides">
+          <span aria-hidden="true">‹</span>
+        </button>
+        <button class="slider-btn slider-siguiente" aria-label="Siguiente (Próximo slide)" aria-controls="slider-slides">
+          <span aria-hidden="true">›</span>
+        </button>
+      </div>
+      <div class="slider-indicadores" role="tablist" aria-label="Indicadores de banner">
+        <button role="tab" aria-selected="true" aria-controls="slide-1" aria-label="Ir al slide 1" class="indicador activo"></button>
+        <button role="tab" aria-selected="false" aria-controls="slide-2" aria-label="Ir al slide 2" class="indicador"></button>
+        <button role="tab" aria-selected="false" aria-controls="slide-3" aria-label="Ir al slide 3" class="indicador"></button>
+      </div>
+    </div>
+  </section>
+  <div class="seccion-clientes">
+  <div class="container">
+    <p class="clientes-titulo">Empresas que confian en nosotros</p>
+    <div class="logos-clientes">
+      <div class="logo-cliente">Distribuidora La Paz</div>
+      <div class="logo-cliente">TechGroup SV</div>
+      <div class="logo-cliente">Supermercados Nova</div>
+      <div class="logo-cliente">Grupo Financiero CR</div>
+      <div class="logo-cliente">Industrias del Norte</div>
+      <div class="logo-cliente">Constructora HN</div>
+      <div class="logo-cliente">MediCenter GT</div>
+    </div>
+  </div>
+</div>
+
+  <!-- SERVICIOS -->
+  <section class="seccion-gris">
+    <div class="container">
+      <div class="cab-sec">
+        <div class="etiqueta etiqueta-indigo">Nuestros servicios</div>
+        <h2>Lo que <span>ofrecemos</span></h2>
+        <p>Desarrollamos soluciones personalizadas para cada necesidad de tu empresa.</p>
+      </div>
+      <div class="row g-4">
+        <div class="col-lg-4 col-md-6">
+          <div class="tarjeta-servicio linea-indigo">
+            <div class="servicio-icono">
+              <img src="img/tarjeta servicio1.jpeg" alt="ERP"/>
+            </div>
+            <h3>ERP Nova</h3>
+            <p>Sistema integral de gestión empresarial con módulos de contabilidad, inventario, RRHH y punto de venta completamente integrados.</p>
+          </div>
+        </div>
+        <div class="col-lg-4 col-md-6">
+          <div class="tarjeta-servicio linea-naranja">
+            <div class="servicio-icono">
+              <img src="img/targeta servicio2.jpeg" alt="Cloud"/>
+            </div>
+            <h3>CloudSync</h3>
+            <p>Sincronización y respaldo en la nube con cifrado AES-256, acceso desde cualquier dispositivo y disponibilidad 99.9% garantizada.</p>
+          </div>
+        </div>
+        <div class="col-lg-4 col-md-6">
+          <div class="tarjeta-servicio linea-verde">
+            <div class="servicio-icono">
+              <img src="img/targeta servicio3.jpeg" alt="Analytics"/>
+            </div>
+            <h3>DataVault</h3>
+            <p>Business intelligence con dashboards interactivos, reportes en tiempo real y predicciones basadas en machine learning.</p>
+          </div>
+        </div>
+        <div class="col-lg-4 col-md-6">
+          <div class="tarjeta-servicio linea-cielo">
+            <div class="servicio-icono">
+              <img src="img/targeta servicio4.jpeg" alt="Mobile"/>
+            </div>
+            <h3>App Móvil</h3>
+            <p>Aplicaciones nativas para iOS y Android que se sincronizan en tiempo real con todos tus sistemas empresariales.</p>
+          </div>
+        </div>
+        <div class="col-lg-4 col-md-6">
+          <div class="tarjeta-servicio linea-rosa">
+            <div class="servicio-icono">
+              <img src="img/targeta servicio5.jpeg" alt="Impl"/>
+            </div>
+            <h3>Implementación</h3>
+            <p>Acompañamiento completo desde el análisis hasta la puesta en marcha, con capacitación para tu equipo.</p>
+          </div>
+        </div>
+        <div class="col-lg-4 col-md-6">
+          <div class="tarjeta-servicio linea-ambar">
+            <div class="servicio-icono">
+              <img src="img/targeta servicio6.jpeg" alt="Soporte"/>
+            </div>
+            <h3>Soporte 24/7</h3>
+            <p>Soporte técnico disponible las 24 horas, 7 días a la semana con tiempos de respuesta garantizados por SLA.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <div class="sec-est">
+    <div class="container">
+      <div class="row g-0">
+        <div class="est-item col-6 col-lg-3">
+          <div class="est-num">200<span class="est-unid">+</span></div>
+          <div class="est-etq">Empresas clientes activas</div>
+        </div>
+        <div class="est-item col-6 col-lg-3">
+          <div class="est-num">99.9<span class="est-unid">%</span></div>
+          <div class="est-etq">Uptime garantizado por SLA</div>
+        </div>
+        <div class="est-item col-6 col-lg-3">
+          <div class="est-num">5<span class="est-unid">+</span></div>
+          <div class="est-etq">Años de experiencia</div>
+        </div>
+        <div class="est-item col-6 col-lg-3">
+          <div class="est-num">4</div>
+          <div class="est-etq">Países en Centroamérica</div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <section class="seccion-gris">
+    <div class="container">
+      <div class="cab-sec">
+        <div class="etiqueta etiqueta-naranja">Productos más exitosos</div>
+        <h2>Nuestros <span>productos</span></h2>
+        <p>Conoce cómo nuestras soluciones han transformado empresas en toda la región.</p>
+      </div>
+      <div class="row g-4">
+        <div class="col-lg-4 col-md-6">
+          <div class="tarjeta-producto">
+            <div class="producto-imagen">
+              <img src="img/producto index1.jpeg" alt="ERP"/>
+              <div class="producto-sombra"></div>
+              <div class="producto-badge"><span class="etiqueta etiqueta-indigo etiqueta-xs">ERP Nova</span></div>
+            </div>
+            <div class="producto-texto">
+              <h3>Distribuidora La Paz — Gestión total</h3>
+              <p>ERP Nova redujo el tiempo de procesamiento de pedidos en un 65% y eliminó errores de inventario.</p>
+              <a href="galeria.html" class="btn-cn btn-cn-borde btn-cn-pequeño mt-14">Ver producto &rarr;</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-4 col-md-6">
+          <div class="tarjeta-producto">
+            <div class="producto-imagen">
+              <img src="img/producto index2.jpeg" alt="CloudSync"/>
+              <div class="producto-sombra"></div>
+              <div class="producto-badge"><span class="etiqueta etiqueta-verde etiqueta-xs">CloudSync</span></div>
+            </div>
+            <div class="producto-texto">
+              <h3>TechGroup SV — Migración a la nube</h3>
+              <p>Migración completa logrando un ahorro del 40% en costos de IT y mayor disponibilidad operativa.</p>
+              <a href="galeria.html" class="btn-cn btn-cn-borde btn-cn-pequeño mt-14">Ver producto &rarr;</a>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-4 col-md-6">
+          <div class="tarjeta-producto">
+            <div class="producto-imagen">
+              <img src="img/producto index3.jpeg" alt="DataVault"/>
+              <div class="producto-sombra"></div>
+              <div class="producto-badge"><span class="etiqueta etiqueta-rosa etiqueta-xs">DataVault</span></div>
+            </div>
+            <div class="producto-texto">
+              <h3>Supermercados Nova — Analytics 360°</h3>
+              <p>DataVault permitió predecir demanda con 92% de precisión, reduciendo el desperdicio un 30%.</p>
+              <a href="galeria.html" class="btn-cn btn-cn-borde btn-cn-pequeño mt-14">Ver producto &rarr;</a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="centrar-mt">
+        <a href="galeria.html" class="btn-cn btn-cn-borde">Ver todos los productos &rarr;</a>
+      </div>
+    </div>
+  </section>
+  <section class="seccion-testimonios">
+  <div class="container">
+    <div class="encabezado-seccion">
+      <div class="etiqueta etiqueta-indigo">Lo que dicen nuestros clientes</div>
+      <h2>Historias de <span>exito</span></h2>
+      <p>Mas de 200 empresas en Centroamerica han transformado su operacion con CodeNova.</p>
+    </div>
+    <div class="row g-4">
+      <div class="col-lg-4 col-md-6">
+        <div class="tarjeta-testimonio">
+          <div class="estrellas"><span class="estrella">★</span><span class="estrella">★</span><span class="estrella">★</span><span class="estrella">★</span><span class="estrella">★</span></div>
+          <div class="testimonio-comillas">"</div>
+          <p class="testimonio-texto">ERP Nova transformo completamente nuestra operacion. Redujimos los errores de inventario en un 90% y el tiempo de facturacion a la mitad. El equipo de implementacion fue excepcional.</p>
+          <div class="testimonio-autor">
+            <div class="testimonio-avatar">👨‍💼</div>
+            <div><div class="testimonio-nombre">Roberto Hernandez</div><div class="testimonio-cargo">Gerente General, Distribuidora La Paz</div></div>
+          </div>
+        </div>
+      </div>
+      <div class="col-lg-4 col-md-6">
+        <div class="tarjeta-testimonio">
+          <div class="estrellas"><span class="estrella">★</span><span class="estrella">★</span><span class="estrella">★</span><span class="estrella">★</span><span class="estrella">★</span></div>
+          <div class="testimonio-comillas">"</div>
+          <p class="testimonio-texto">La migracion a CloudSync fue impecable. En 3 dias teniamos todo funcionando y el ahorro en infraestructura fue inmediato. El soporte 24/7 nos da mucha tranquilidad operativa.</p>
+          <div class="testimonio-autor">
+            <div class="testimonio-avatar">👩‍💼</div>
+            <div><div class="testimonio-nombre">Maria Fernanda Solis</div><div class="testimonio-cargo">CTO, TechGroup SV</div></div>
+          </div>
+        </div>
+      </div>
+      <div class="col-lg-4 col-md-6">
+        <div class="tarjeta-testimonio">
+          <div class="estrellas"><span class="estrella">★</span><span class="estrella">★</span><span class="estrella">★</span><span class="estrella">★</span><span class="estrella">★</span></div>
+          <div class="testimonio-comillas">"</div>
+          <p class="testimonio-texto">DataVault nos permitio anticipar la demanda con una precision que nunca habiamos logrado. Redujimos el desperdicio un 30% en el primer trimestre. Totalmente recomendado.</p>
+          <div class="testimonio-autor">
+            <div class="testimonio-avatar">👨‍🏫</div>
+            <div><div class="testimonio-nombre">Carlos Medina</div><div class="testimonio-cargo">Director de Operaciones, Supermercados Nova</div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+  <section class="seccion-tecnologias">
+  <div class="container">
+    <div class="encabezado-seccion">
+      <div class="etiqueta etiqueta-coral">Stack tecnologico</div>
+      <h2>Tecnologias de <span>vanguardia</span></h2>
+      <p>Utilizamos las herramientas mas modernas del mercado para construir soluciones robustas y escalables.</p>
+    </div>
+    <div class="tech-grid">
+      <div class="tech-item"><div class="tech-icono">⚛️</div><div class="tech-nombre">React</div><div class="tech-tipo">Frontend</div></div>
+      <div class="tech-item"><div class="tech-icono">🟢</div><div class="tech-nombre">Node.js</div><div class="tech-tipo">Backend</div></div>
+      <div class="tech-item"><div class="tech-icono">🐘</div><div class="tech-nombre">PostgreSQL</div><div class="tech-tipo">Base de datos</div></div>
+      <div class="tech-item"><div class="tech-icono">☁️</div><div class="tech-nombre">AWS</div><div class="tech-tipo">Cloud</div></div>
+      <div class="tech-item"><div class="tech-icono">🐳</div><div class="tech-nombre">Docker</div><div class="tech-tipo">DevOps</div></div>
+      <div class="tech-item"><div class="tech-icono">🤖</div><div class="tech-nombre">Python AI</div><div class="tech-tipo">Machine Learning</div></div>
+      <div class="tech-item"><div class="tech-icono">📱</div><div class="tech-nombre">React Native</div><div class="tech-tipo">Mobile</div></div>
+      <div class="tech-item"><div class="tech-icono">🔐</div><div class="tech-nombre">OAuth 2.0</div><div class="tech-tipo">Seguridad</div></div>
+    </div>
+  </div>
+</section>
+  <section class="seccion-precios">
+  <div class="container">
+    <div class="encabezado-seccion">
+      <div class="etiqueta etiqueta-mint">Planes y precios</div>
+      <h2>Inversion que <span>rinde frutos</span></h2>
+      <p>Elige el plan que mejor se adapte al tamano y necesidades de tu empresa. Todos incluyen soporte local.</p>
+    </div>
+    <div class="row g-4 justify-content-center">
+      <div class="col-lg-4 col-md-6">
+        <div class="tarjeta-precio">
+          <div class="precio-nombre">Starter</div>
+          <div class="precio-monto">$299<span>/mes</span></div>
+          <div class="precio-periodo">Para empresas de hasta 10 usuarios</div>
+          <ul class="precio-lista">
+            <li>ERP Nova — Modulo basico</li>
+            <li>Hasta 10 usuarios simultaneos</li>
+            <li>5 GB de almacenamiento cloud</li>
+            <li>Soporte por correo electronico</li>
+            <li>Actualizaciones automaticas</li>
+            <li class="no-incluido">App movil</li>
+            <li class="no-incluido">Modulo de analitica</li>
+          </ul>
+          <a href="contacto.html" class="boton boton-borde btn-full">Solicitar demo &rarr;</a>
+        </div>
+      </div>
+      <div class="col-lg-4 col-md-6">
+        <div class="tarjeta-precio precio-destacado">
+          <div class="precio-badge-top">Mas popular</div>
+          <div class="precio-nombre">Business</div>
+          <div class="precio-monto">$699<span>/mes</span></div>
+          <div class="precio-periodo">Para empresas de hasta 50 usuarios</div>
+          <ul class="precio-lista">
+            <li>ERP Nova — Modulos completos</li>
+            <li>Hasta 50 usuarios simultaneos</li>
+            <li>50 GB de almacenamiento cloud</li>
+            <li>Soporte telefonico y por correo</li>
+            <li>Actualizaciones automaticas</li>
+            <li>App movil iOS y Android</li>
+            <li>DataVault — Analitica basica</li>
+          </ul>
+          <a href="contacto.html" class="boton boton-primario btn-full">Solicitar demo &rarr;</a>
+        </div>
+      </div>
+      <div class="col-lg-4 col-md-6">
+        <div class="tarjeta-precio">
+          <div class="precio-nombre">Enterprise</div>
+          <div class="precio-monto">$1,499<span>/mes</span></div>
+          <div class="precio-periodo">Usuarios ilimitados y personalizacion total</div>
+          <ul class="precio-lista">
+            <li>ERP Nova — Totalmente personalizado</li>
+            <li>Usuarios ilimitados</li>
+            <li>500 GB de almacenamiento cloud</li>
+            <li>Soporte 24/7 con SLA garantizado</li>
+            <li>Actualizaciones prioritarias</li>
+            <li>App movil iOS y Android</li>
+            <li>DataVault con IA avanzada</li>
+          </ul>
+          <a href="contacto.html" class="boton boton-borde btn-full">Contactar ventas &rarr;</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+  <div class="seccion-newsletter">
+  <div class="container newsletter-contenido">
+    <div class="etiqueta etiqueta-mint margen-abajo-16">Mantente informado</div>
+    <h2>Recibe novedades y<br/>consejos de transformacion digital</h2>
+    <p>Unete a mas de 1,500 gerentes y directores que reciben nuestro boletin mensual.</p>
+    <div class="newsletter-form">
+      <input type="email" class="newsletter-input" placeholder="correo@empresa.com"/>
+      <a href="contacto.html" class="boton boton-blanco">Suscribirme &rarr;</a>
+    </div>
+  </div>
+</div>
+  <section class="seccion-cta">
+  <div class="fondo-cta"><img src="https://images.unsplash.com/photo-1497366216548-37526070297c?w=1600&h=600&fit=crop" alt=""/></div>
+  <div class="superposicion-cta"></div>
+  <div class="container interior-cta">
+    <h2>Contrata a los mejores desarrolladores<br/>y disenadores del mercado</h2>
+    <p>Obtén una demo gratuita de cualquier producto. Sin compromisos, sin tarjeta de credito.</p>
+    <a href="contacto.html" class="boton boton-blanco">Solicitar Demo Gratuita &rarr;</a>
+  </div>
+</section>
+</main>
+<footer class="pie-pagina">
+  <div class="container">
+    <div class="row gy-4">
+      <div class="col-lg-5">
+        <div class="pie-descripcion">
+          <a href="index.html" class="pie-logo" aria-label="CodeNova">
+            <img src="img/Logo.png" alt="CodeNova"/>
+          </a>
+          <p>Empresa salvadoreña especializada en software empresarial. Transformando negocios en Centroamérica desde 2020.</p>
+          <div class="redes-sociales">
+            <a href="#" aria-label="Facebook">f</a>
+            <a href="#" aria-label="X">X</a>
+            <a href="#" aria-label="LinkedIn">in</a>
+            <a href="#" aria-label="Instagram">ig</a>
+          </div>
+        </div>
+      </div>
+      <div class="col-lg-2 col-md-4">
+        <div class="columna-pie">
+          <h4>Productos</h4>
+          <ul>
+            <li><a href="galeria.html">ERP Nova</a></li>
+            <li><a href="galeria.html">CloudSync</a></li>
+            <li><a href="galeria.html">DataVault</a></li>
+            <li><a href="contacto.html">Licencias</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="col-lg-2 col-md-4">
+        <div class="columna-pie">
+          <h4>Empresa</h4>
+          <ul>
+            <li><a href="acerca.html">Acerca de</a></li>
+            <li><a href="autores.html">Equipo</a></li>
+            <li><a href="contacto.html">Contacto</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="col-lg-3 col-md-4">
+        <div class="columna-pie">
+          <h4>Contacto</h4>
+          <ul>
+            <li><a href="mailto:info@codenova.com">info@codenova.com</a></li>
+            <li><a href="tel:+50322000000">+503 2200-0000</a></li>
+            <li>San Salvador, El Salvador</li>
+            <li>Lun–Vie 8:00–17:00</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="pie-inferior">
+      <span>&copy; 2026 CodeNova S.A. de C.V. Todos los derechos reservados.</span>
+      <span>LME-404 &mdash; Universidad Don Bosco</span>
+    </div>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

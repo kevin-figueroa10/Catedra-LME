@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Galería — CodeNova</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"/>
+  <link rel="stylesheet" href="css/styles.css"/>
+</head>
+<body>
+
+<nav class="nav-principal" id="navbar">
+  <div class="nav-cont">
+    <a href="index.html" class="nav-logo-link" aria-label="CodeNova">
+      <img src="img/Logo.png" alt="CodeNova"/>
+    </a>
+    <ul class="nav-menu" id="navMenu">
+      <li><a href="index.html">Inicio</a></li>
+      <li><a href="galeria.html" class="activo">Galería</a></li>
+      <li><a href="acerca.html">Acerca de</a></li>
+      <li><a href="contacto.html">Contacto</a></li>
+      <li><a href="autores.html">Autores</a></li>
+      <li class="nav-accion">
+        <a href="contacto.html" class="btn-cn btn-cn-primario btn-cn-pequeño">Solicitar Demo</a>
+      </li>
+    </ul>
+    <button class="btn-menu" id="btnMenu" aria-label="Menú">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<main>
+
+  <div class="enc-pag">
+    <div class="enc-pag-fondo"></div>
+    <div class="enc-pag-burbuja burbuja-der"></div>
+    <div class="enc-pag-burbuja burbuja-izq"></div>
+    <div class="enc-pag-cont">
+      <div class="container">
+        <div class="etq etq-ind mb-16">Capturas y demos</div>
+        <h1>Galería de <span>Productos</span></h1>
+        <p>Explora nuestras soluciones en acción: interfaces, dashboards y resultados en empresas reales.</p>
+      </div>
+    </div>
+  </div>
+
+  <section>
+    <div class="container">
+
+      <div class="filtros-galeria">
+        <button class="btn-filtro activo" data-filtro="todos">Todos</button>
+        <button class="btn-filtro" data-filtro="erp">ERP Nova</button>
+        <button class="btn-filtro" data-filtro="cloud">CloudSync</button>
+        <button class="btn-filtro" data-filtro="data">DataVault</button>
+        <button class="btn-filtro" data-filtro="mobile">Mobile</button>
+      </div>
+
+      <div class="row g-4" id="galeriaGrid">
+
+        <div class="col-lg-8 col-md-6">
+          <div class="galeria-item destacado" data-cat="erp"
+            data-img="img/producto index1.jpeg"
+            data-titulo="ERP Nova — Dashboard Principal"
+            data-desc="Vista principal del módulo de gestión empresarial. KPIs en tiempo real, gráficas de ventas, control de inventario y estado financiero en un solo panel."
+            onclick="abrirLightbox(this)">
+            <div class="galeria-miniatura">
+              <img src="img/producto index1.jpeg" alt="ERP Dashboard"/>
+              <div class="galeria-overlay">🔍</div>
+            </div>
+            <div class="galeria-info">
+              <h3>Dashboard principal</h3>
+              <p>ERP Nova &mdash; Vista general de KPIs</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-4 col-md-6">
+          <div class="galeria-item" data-cat="erp"
+            data-img="img/producto index2.1.jpeg"
+            data-titulo="ERP Nova — Módulo de Inventario"
+            data-desc="Gestión completa de inventario con alertas automáticas de stock mínimo, historial de movimientos y generación de órdenes de compra con un solo clic."
+            onclick="abrirLightbox(this)">
+            <div class="galeria-miniatura">
+              <img src="img/producto index2.1.jpeg" alt="Inventario"/>
+              <div class="galeria-overlay">🔍</div>
+            </div>
+            <div class="galeria-info">
+              <h3>Módulo de inventario</h3>
+              <p>ERP Nova &mdash; Control de stock en tiempo real</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-4 col-md-6">
+          <div class="galeria-item" data-cat="cloud"
+            data-img="img/producto index2.jpeg"
+            data-titulo="CloudSync — Panel de Control"
+            data-desc="Panel de administración de archivos en la nube con sincronización automática, control de versiones y gestión granular de permisos por usuario."
+            onclick="abrirLightbox(this)">
+            <div class="galeria-miniatura">
+              <img src="img/producto index2.jpeg" alt="Cloud"/>
+              <div class="galeria-overlay">🔍</div>
+            </div>
+            <div class="galeria-info">
+              <h3>Panel de control</h3>
+              <p>CloudSync &mdash; Gestión en la nube</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-4 col-md-6">
+          <div class="galeria-item" data-cat="data"
+            data-img="img/producto index3.jpeg"
+            data-titulo="DataVault — Analytics Avanzado"
+            data-desc="Análisis avanzado con gráficos interactivos, filtros dinámicos y exportación a múltiples formatos. Business Intelligence al alcance de cualquier área."
+            onclick="abrirLightbox(this)">
+            <div class="galeria-miniatura">
+              <img src="img/producto index3.jpeg" alt="Analytics"/>
+              <div class="galeria-overlay">🔍</div>
+            </div>
+            <div class="galeria-info">
+              <h3>Analytics &amp; Business Intelligence</h3>
+              <p>DataVault &mdash; Análisis de datos empresariales</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-8 col-md-6">
+          <div class="galeria-item destacado" data-cat="mobile"
+            data-img="img/producto 4.jpeg"
+            data-titulo="App Móvil CodeNova"
+            data-desc="Disponible para iOS y Android. Accede a todos tus módulos desde cualquier lugar con sincronización en tiempo real y notificaciones inteligentes."
+            onclick="abrirLightbox(this)">
+            <div class="galeria-miniatura">
+              <img src="img/producto 4.jpeg" alt="Mobile"/>
+              <div class="galeria-overlay">🔍</div>
+            </div>
+            <div class="galeria-info">
+              <h3>Aplicación móvil</h3>
+              <p>iOS &amp; Android &mdash; Acceso remoto seguro</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-4 col-md-6">
+          <div class="galeria-item" data-cat="erp"
+            data-img="img/producto 5.jpeg"
+            data-titulo="ERP Nova — Reportes Financieros"
+            data-desc="Generación automática de reportes financieros: balance general, estado de resultados y flujo de caja. Exportación en PDF y Excel con un clic."
+            onclick="abrirLightbox(this)">
+            <div class="galeria-miniatura">
+              <img src="img/producto 5.jpeg" alt="Reportes"/>
+              <div class="galeria-overlay">🔍</div>
+            </div>
+            <div class="galeria-info">
+              <h3>Reportes financieros</h3>
+              <p>ERP Nova &mdash; Contabilidad automatizada</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-4 col-md-6">
+          <div class="galeria-item" data-cat="cloud"
+            data-img="img/producto 6.jpeg"
+            data-titulo="CloudSync — Centro de Seguridad"
+            data-desc="Cifrado AES-256 para todos los archivos. Autenticación de dos factores, registro de accesos y alertas de seguridad en tiempo real."
+            onclick="abrirLightbox(this)">
+            <div class="galeria-miniatura">
+              <img src="img/producto 6.jpeg" alt="Seguridad"/>
+              <div class="galeria-overlay">🔍</div>
+            </div>
+            <div class="galeria-info">
+              <h3>Centro de seguridad</h3>
+              <p>CloudSync &mdash; Cifrado y control de acceso</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-4 col-md-6">
+          <div class="galeria-item" data-cat="data"
+            data-img="img/producto 7.jpeg"
+            data-titulo="DataVault — Predicciones con IA"
+            data-desc="Motor de predicciones basado en machine learning. Anticipa tendencias de ventas, demanda e inventario con 92% de precisión."
+            onclick="abrirLightbox(this)">
+            <div class="galeria-miniatura">
+              <img src="img/producto 7.jpeg" alt="IA"/>
+              <div class="galeria-overlay">🔍</div>
+            </div>
+            <div class="galeria-info">
+              <h3>Predicciones con Inteligencia Artificial</h3>
+              <p>DataVault &mdash; Machine Learning aplicado</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-4 col-md-6">
+          <div class="galeria-item" data-cat="erp"
+            data-img="img/producto 8.jpeg"
+            data-titulo="ERP Nova — Recursos Humanos"
+            data-desc="Módulo completo de RRHH: gestión de planilla, asistencia biométrica, evaluaciones de desempeño y expedientes digitales de cada colaborador."
+            onclick="abrirLightbox(this)">
+            <div class="galeria-miniatura">
+              <img src="img/producto 8.jpeg" alt="RRHH"/>
+              <div class="galeria-overlay">🔍</div>
+            </div>
+            <div class="galeria-info">
+              <h3>Recursos Humanos</h3>
+              <p>ERP Nova &mdash; Gestión integral de personal</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+<footer class="pie-pagina">
+  <div class="container">
+    <div class="row gy-4">
+      <div class="col-lg-5">
+        <div class="pie-descripcion">
+          <a href="index.html" class="pie-logo" aria-label="CodeNova"><img src="img/Logo.png" alt="CodeNova"/></a>
+          <p>Empresa salvadoreña especializada en software empresarial.</p>
+          <div class="redes-sociales"><a href="#">f</a><a href="#">X</a><a href="#">in</a><a href="#">ig</a></div>
+        </div>
+      </div>
+      <div class="col-lg-2 col-md-4">
+        <div class="columna-pie"><h4>Productos</h4><ul><li><a href="galeria.html">ERP Nova</a></li><li><a href="galeria.html">CloudSync</a></li><li><a href="galeria.html">DataVault</a></li></ul></div>
+      </div>
+      <div class="col-lg-2 col-md-4">
+        <div class="columna-pie"><h4>Empresa</h4><ul><li><a href="acerca.html">Acerca de</a></li><li><a href="autores.html">Equipo</a></li><li><a href="contacto.html">Contacto</a></li></ul></div>
+      </div>
+      <div class="col-lg-3 col-md-4">
+        <div class="columna-pie"><h4>Contacto</h4><ul><li><a href="mailto:info@codenova.com">info@codenova.com</a></li><li>+503 2200-0000</li><li>San Salvador, El Salvador</li></ul></div>
+      </div>
+    </div>
+    <div class="pie-inferior"><span>&copy; 2026 CodeNova. Todos los derechos reservados.</span><span>LME-404 &mdash; Universidad Don Bosco</span></div>
+  </div>
+</footer>
+</body>
+</html>
